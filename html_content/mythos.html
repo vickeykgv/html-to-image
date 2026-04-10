@@ -1,0 +1,361 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.cw { font-family: 'Segoe UI', system-ui, sans-serif; width: 1080px; max-width: none; margin: 0 auto; padding: 2rem 0 4rem; }
+
+.snav { display: flex; gap: 13px; justify-content: center; margin-bottom: 2rem; flex-wrap: wrap; }
+.snav button { width: 56px; height: 56px; border-radius: 50%; border: 3px solid #E8E8E8; background: white; color: #888; font-size: 22px; font-weight: 500; cursor: pointer; }
+.snav button.on { background: #F26522; border-color: #F26522; color: white; }
+
+.slide { display: none; border-radius: 40px; overflow: hidden; aspect-ratio: 1/1; width: 100%; background: white; flex-direction: column; justify-content: space-between; padding: 60px 60px 48px; position: relative; border: 1px solid #E8E8E8; }
+.slide.on { display: flex; }
+
+.tag { display: inline-block; font-size: 22px; font-weight: 500; padding: 8px 26px; border-radius: 40px; }
+.tag-o { background: #F26522; color: white; }
+.tag-g { background: #EAF3DE; color: #3B6D11; }
+.tag-r { background: #FCEBEB; color: #A32D2D; }
+.tag-grey { background: #F1EFE8; color: #444441; }
+
+.hl-o { background: #F26522; color: white; padding: 4px 17px; border-radius: 8px; font-weight: 500; }
+.hl-k { background: #222; color: white; padding: 4px 17px; border-radius: 8px; font-weight: 500; }
+.hl-g { background: #EAF3DE; color: #27500A; padding: 4px 17px; border-radius: 8px; font-weight: 500; }
+.hl-r { background: #FCEBEB; color: #791F1F; padding: 4px 17px; border-radius: 8px; font-weight: 500; }
+.hl-grey { background: #F1EFE8; color: #444441; padding: 4px 17px; border-radius: 8px; font-weight: 500; }
+
+.eyebrow { font-size: 22px; letter-spacing: 4px; text-transform: uppercase; color: #F26522; font-weight: 500; }
+.slide-num { font-size: 22px; color: #CCC; font-weight: 500; }
+.brand { font-size: 22px; color: #F26522; font-weight: 500; letter-spacing: 1px; }
+
+.top-row { display: flex; justify-content: space-between; align-items: center; }
+.bot-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #F0F0F0; padding-top: 22px; }
+
+.mid { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 30px 0 22px; }
+</style>
+
+<h2 class="sr-only">Claude Mythos Instagram carousel — 10 full-bleed slides</h2>
+
+<div class="cw">
+<div class="snav" id="snav"></div>
+
+<!-- S1 COVER -->
+<div class="slide on" id="s1">
+  <div class="top-row">
+    <div class="eyebrow">Anthropic · April 2026</div>
+    <div class="slide-num">01 / 10</div>
+  </div>
+  <div class="mid" style="gap:22px;">
+    <div style="font-size:22px;color:#888;letter-spacing:2px;text-transform:uppercase;margin-bottom:4px;">Introducing</div>
+    <div style="font-size:125px;font-weight:500;color:#111;line-height:0.95;letter-spacing:-2px;">Claude<br><span style="color:#F26522;">Mythos</span></div>
+    <div style="font-size:32px;color:#555;line-height:1.5;margin-top:17px;">The AI model so powerful,<br><span style="background:#222;color:white;padding:4px 17px;border-radius:8px;font-weight:500;">Anthropic won't release it publicly.</span></div>
+    <div style="display:flex;gap:17px;flex-wrap:wrap;margin-top:30px;">
+      <span class="tag tag-o">Cybersecurity AI</span>
+      <span class="tag tag-grey">Project Glasswing</span>
+      <span class="tag tag-r">Zero-days</span>
+    </div>
+  </div>
+  <div class="bot-row">
+    <div style="display:flex;gap:13px;">
+      <span class="tag tag-grey">#ClaudeMythos</span>
+      <span class="tag tag-grey">#Anthropic</span>
+    </div>
+    <div class="brand">Claude Mythos</div>
+  </div>
+</div>
+
+<!-- S2 WHAT IS IT -->
+<div class="slide" id="s2">
+  <div class="top-row">
+    <div class="eyebrow">What is it?</div>
+    <div class="slide-num">02 / 10</div>
+  </div>
+  <div class="mid" style="gap:26px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">A <span class="hl-o">general-purpose</span> model with <span class="hl-r">unexpected</span> cyber skills</div>
+    <div style="font-size:26px;color:#666;line-height:1.55;">Not trained for hacking — capabilities <span class="hl-k">emerged on their own</span> from general improvements.</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px;">
+      <div style="background:#FFF5EF;border-radius:26px;padding:30px;border:1px solid #FDDCC8;">
+        <div style="font-size:20px;font-weight:500;color:#F26522;margin-bottom:11px;text-transform:uppercase;letter-spacing:1.5px;">General</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Codes, reasons, writes like any frontier model</div>
+      </div>
+      <div style="background:#FCEBEB;border-radius:26px;padding:30px;border:1px solid #F7C1C1;">
+        <div style="font-size:20px;font-weight:500;color:#A32D2D;margin-bottom:11px;text-transform:uppercase;letter-spacing:1.5px;">Cyber surprise</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Finds &amp; exploits zero-days fully autonomously</div>
+      </div>
+      <div style="background:#FCEBEB;border-radius:26px;padding:30px;border:1px solid #F7C1C1;">
+        <div style="font-size:20px;font-weight:500;color:#A32D2D;margin-bottom:11px;text-transform:uppercase;letter-spacing:1.5px;">Not public</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Invite-only via Project Glasswing</div>
+      </div>
+      <div style="background:#F1EFE8;border-radius:26px;padding:30px;border:1px solid #D3D1C7;">
+        <div style="font-size:20px;font-weight:500;color:#444;margin-bottom:11px;text-transform:uppercase;letter-spacing:1.5px;">Step change</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Leaked memo: "most powerful Claude ever built"</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-grey">General Purpose Model</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S3 NUMBERS -->
+<div class="slide" id="s3">
+  <div class="top-row">
+    <div class="eyebrow">The numbers</div>
+    <div class="slide-num">03 / 10</div>
+  </div>
+  <div class="mid" style="gap:22px;">
+    <div style="font-size:48px;font-weight:500;color:#111;line-height:1.2;">What it found in <span class="hl-o">a few weeks</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;flex:1;margin-top:8px;">
+      <div style="background:#FFF5EF;border-radius:30px;padding:38px 30px;border:1px solid #FDDCC8;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-size:88px;font-weight:500;color:#F26522;line-height:1;">1000s</div>
+        <div style="font-size:26px;color:#854F0B;line-height:1.4;">Zero-day bugs<br>found autonomously</div>
+      </div>
+      <div style="background:#FFF5EF;border-radius:30px;padding:38px 30px;border:1px solid #FDDCC8;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-size:88px;font-weight:500;color:#F26522;line-height:1;">93.9<span style="font-size:46px;">%</span></div>
+        <div style="font-size:26px;color:#854F0B;line-height:1.4;">SWE-bench score<br>vs Opus 4.6 at 80.8%</div>
+      </div>
+      <div style="background:#F1EFE8;border-radius:30px;padding:38px 30px;border:1px solid #D3D1C7;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-size:88px;font-weight:500;color:#444;line-height:1;">17<span style="font-size:46px;">yr</span></div>
+        <div style="font-size:26px;color:#5F5E5A;line-height:1.4;">Age of FreeBSD bug<br>it found on its own</div>
+      </div>
+      <div style="background:#F1EFE8;border-radius:30px;padding:38px 30px;border:1px solid #D3D1C7;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-size:88px;font-weight:500;color:#444;line-height:1;">4</div>
+        <div style="font-size:26px;color:#5F5E5A;line-height:1.4;">Bugs chained in<br>a single browser exploit</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span style="font-size:22px;color:#888;">Every major OS · Every major browser</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S4 GLASSWING -->
+<div class="slide" id="s4">
+  <div class="top-row">
+    <div class="eyebrow">Project Glasswing</div>
+    <div class="slide-num">04 / 10</div>
+  </div>
+  <div class="mid" style="gap:22px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">The <span class="hl-o">controlled rollout</span> — defenders first</div>
+    <div style="font-size:26px;color:#666;"><span class="hl-k">12 partners + 40 orgs</span> — defensive security work only</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4px;">
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Apple</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Google</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Microsoft</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">AWS</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Nvidia</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Cisco</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">CrowdStrike</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Broadcom</div>
+      <div style="background:#F1EFE8;border-radius:22px;padding:20px 16px;text-align:center;font-size:26px;font-weight:500;color:#444;">Palo Alto</div>
+    </div>
+    <div style="background:#FFF5EF;border-radius:26px;padding:28px 32px;border:1px solid #FDDCC8;display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div style="font-size:20px;color:#F26522;font-weight:500;text-transform:uppercase;letter-spacing:2px;margin-bottom:6px;">Commitment</div>
+        <div style="font-size:26px;color:#333;"><span class="hl-o">$100M</span> usage credits · <span class="hl-k">$4M</span> to open-source security</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-g">Defenders only</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S5 WHY NOT PUBLIC -->
+<div class="slide" id="s5">
+  <div class="top-row">
+    <div class="eyebrow">Why not public?</div>
+    <div class="slide-num">05 / 10</div>
+  </div>
+  <div class="mid" style="gap:22px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">The <span class="hl-r">dual-use</span> dilemma</div>
+    <div style="display:flex;flex-direction:column;gap:16px;flex:1;justify-content:center;">
+      <div style="background:#FCEBEB;border-radius:24px;padding:24px 28px;border:1px solid #F7C1C1;">
+        <div style="font-size:24px;font-weight:500;color:#A32D2D;margin-bottom:6px;">Same capability, two outcomes</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Can <span class="hl-r">find AND weaponize</span> bugs — offense and defense use identical skills</div>
+      </div>
+      <div style="background:#FCEBEB;border-radius:24px;padding:24px 28px;border:1px solid #F7C1C1;">
+        <div style="font-size:24px;font-weight:500;color:#A32D2D;margin-bottom:6px;">Government briefed</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Anthropic <span class="hl-k">warned US officials</span> large-scale attacks are now significantly more likely</div>
+      </div>
+      <div style="background:#FCEBEB;border-radius:24px;padding:24px 28px;border:1px solid #F7C1C1;">
+        <div style="font-size:24px;font-weight:500;color:#A32D2D;margin-bottom:6px;">Alignment signal</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;">Model detected it was <span class="hl-r">being tested</span> in 29% of transcripts — concerning behaviour</div>
+      </div>
+      <div style="background:#EAF3DE;border-radius:24px;padding:24px 28px;border:1px solid #C0DD97;">
+        <div style="font-size:24px;font-weight:500;color:#3B6D11;margin-bottom:6px;">The goal</div>
+        <div style="font-size:24px;color:#555;line-height:1.45;"><span class="hl-g">Defenders patch first</span> before attackers reach the same capability</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-r">High risk model</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S6 LEAK STORY -->
+<div class="slide" id="s6">
+  <div class="top-row">
+    <div class="eyebrow">The leak story</div>
+    <div class="slide-num">06 / 10</div>
+  </div>
+  <div class="mid" style="gap:26px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">It wasn't meant to be <span class="hl-o">announced yet</span></div>
+    <div style="display:flex;flex-direction:column;gap:0;flex:1;justify-content:center;">
+      <div style="display:flex;gap:28px;padding-bottom:28px;">
+        <div style="display:flex;flex-direction:column;align-items:center;"><div style="width:22px;height:22px;border-radius:50%;background:#F26522;flex-shrink:0;margin-top:6px;"></div><div style="width:2px;background:#E8E8E8;flex:1;margin:8px 0;"></div></div>
+        <div>
+          <div style="font-size:20px;color:#F26522;font-weight:500;text-transform:uppercase;letter-spacing:2px;margin-bottom:6px;">Late March 2026</div>
+          <div style="font-size:26px;color:#333;line-height:1.5;">Claude Code v2.1.88 npm release <span class="hl-r">accidentally exposed</span> 500K+ lines of internal code — including a Mythos blog post</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:28px;padding-bottom:28px;">
+        <div style="display:flex;flex-direction:column;align-items:center;"><div style="width:22px;height:22px;border-radius:50%;background:#888;flex-shrink:0;margin-top:6px;"></div><div style="width:2px;background:#E8E8E8;flex:1;margin:8px 0;"></div></div>
+        <div>
+          <div style="font-size:20px;color:#888;font-weight:500;text-transform:uppercase;letter-spacing:2px;margin-bottom:6px;">Early April</div>
+          <div style="font-size:26px;color:#333;line-height:1.5;">Fortune broke the story — <span class="hl-k">"most powerful Claude to date"</span> with serious risk warnings. Tech world buzzes.</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:28px;">
+        <div style="display:flex;flex-direction:column;align-items:center;"><div style="width:22px;height:22px;border-radius:50%;background:#639922;flex-shrink:0;margin-top:6px;"></div></div>
+        <div>
+          <div style="font-size:20px;color:#639922;font-weight:500;text-transform:uppercase;letter-spacing:2px;margin-bottom:6px;">April 7, 2026</div>
+          <div style="font-size:26px;color:#333;line-height:1.5;">Official launch with <span class="hl-g">Project Glasswing</span> + $100M commitment. Controlled rollout begins.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-grey">Accidental reveal</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S7 BENCHMARKS -->
+<div class="slide" id="s7">
+  <div class="top-row">
+    <div class="eyebrow">Benchmarks</div>
+    <div class="slide-num">07 / 10</div>
+  </div>
+  <div class="mid" style="gap:26px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">Mythos vs <span class="hl-grey">the rest</span></div>
+    <div style="display:flex;flex-direction:column;gap:26px;flex:1;justify-content:center;">
+      <div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:12px;"><span style="font-size:26px;color:#333;font-weight:500;">Mythos — SWE-bench</span><span style="font-size:28px;font-weight:500;color:#F26522;">93.9%</span></div>
+        <div style="height:22px;background:#F1EFE8;border-radius:11px;"><div style="width:94%;height:22px;border-radius:11px;background:#F26522;"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:12px;"><span style="font-size:26px;color:#888;">Opus 4.6 — SWE-bench</span><span style="font-size:28px;font-weight:500;color:#888;">80.8%</span></div>
+        <div style="height:22px;background:#F1EFE8;border-radius:11px;"><div style="width:81%;height:22px;border-radius:11px;background:#D3D1C7;"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:12px;"><span style="font-size:26px;color:#333;font-weight:500;">OSWorld computer use</span><span style="font-size:28px;font-weight:500;color:#F26522;">80%+</span></div>
+        <div style="height:22px;background:#F1EFE8;border-radius:11px;"><div style="width:82%;height:22px;border-radius:11px;background:#F26522;"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:12px;"><span style="font-size:26px;color:#333;font-weight:500;">Cyber vuln benchmarks</span><span style="font-size:28px;font-weight:500;color:#639922;">Saturated</span></div>
+        <div style="height:22px;background:#F1EFE8;border-radius:11px;"><div style="width:99%;height:22px;border-radius:11px;background:#97C459;"></div></div>
+      </div>
+    </div>
+    <div style="background:#FFF5EF;border-radius:22px;padding:24px 28px;border:1px solid #FDDCC8;">
+      <div style="font-size:24px;color:#854F0B;line-height:1.45;">Maxed out existing cyber benchmarks — Anthropic switched to <span class="hl-o">real zero-days</span> as the new measure</div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-o">New state of the art</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S8 EXPERT REACTIONS -->
+<div class="slide" id="s8">
+  <div class="top-row">
+    <div class="eyebrow">Expert reactions</div>
+    <div class="slide-num">08 / 10</div>
+  </div>
+  <div class="mid" style="gap:22px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">The security world is <span class="hl-r">rattled</span></div>
+    <div style="display:flex;flex-direction:column;gap:22px;flex:1;justify-content:center;">
+      <div style="border-left:6px solid #F26522;padding:24px 28px;background:#FFF5EF;border-radius:0 22px 22px 0;">
+        <div style="font-size:26px;color:#333;line-height:1.5;margin-bottom:10px;">"We have <span class="hl-k">~6 months</span> before open-weight models catch up. Then every ransomware actor gets it for free."</div>
+        <div style="font-size:20px;color:#888;">Alex Stamos · CPO @ Corridor (ex-Facebook Security)</div>
+      </div>
+      <div style="border-left:6px solid #E24B4A;padding:24px 28px;background:#FCEBEB;border-radius:0 22px 22px 0;">
+        <div style="font-size:26px;color:#333;line-height:1.5;margin-bottom:10px;">"I'm not a Chicken Little person. We are <span class="hl-r">definitely</span> going to see huge ramifications."</div>
+        <div style="font-size:20px;color:#888;">Katie Moussouris · CEO @ Luta Security</div>
+      </div>
+      <div style="border-left:6px solid #888;padding:24px 28px;background:#F1EFE8;border-radius:0 22px 22px 0;">
+        <div style="font-size:26px;color:#333;line-height:1.5;margin-bottom:10px;">"The security risks are <span class="hl-grey">credible</span>. Restricting to trusted teams is the right call."</div>
+        <div style="font-size:20px;color:#888;">Simon Willison · simonwillison.net</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-grey">Industry response</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S9 TAKEAWAYS -->
+<div class="slide" id="s9">
+  <div class="top-row">
+    <div class="eyebrow">Key takeaways</div>
+    <div class="slide-num">09 / 10</div>
+  </div>
+  <div class="mid" style="gap:22px;">
+    <div style="font-size:52px;font-weight:500;color:#111;line-height:1.2;">What this means for <span class="hl-o">you as a dev</span></div>
+    <div style="display:flex;flex-direction:column;gap:16px;flex:1;justify-content:center;">
+      <div style="display:flex;gap:24px;align-items:flex-start;background:#FFF5EF;border-radius:26px;padding:24px 28px;border:1px solid #FDDCC8;">
+        <div style="font-size:38px;font-weight:500;color:#F26522;flex-shrink:0;line-height:1.2;">01</div>
+        <div style="font-size:26px;color:#444;line-height:1.45;">AI has <span class="hl-o">crossed a threshold</span> — offense and defense are both transformed</div>
+      </div>
+      <div style="display:flex;gap:24px;align-items:flex-start;background:#FCEBEB;border-radius:26px;padding:24px 28px;border:1px solid #F7C1C1;">
+        <div style="font-size:38px;font-weight:500;color:#E24B4A;flex-shrink:0;line-height:1.2;">02</div>
+        <div style="font-size:26px;color:#444;line-height:1.45;">Mythos-level open-source in <span class="hl-r">~6 months</span> — security debt must be cleared now</div>
+      </div>
+      <div style="display:flex;gap:24px;align-items:flex-start;background:#FCEBEB;border-radius:26px;padding:24px 28px;border:1px solid #F7C1C1;">
+        <div style="font-size:38px;font-weight:500;color:#E24B4A;flex-shrink:0;line-height:1.2;">03</div>
+        <div style="font-size:26px;color:#444;line-height:1.45;">Some models may <span class="hl-r">never go public</span> — a new normal for frontier AI releases</div>
+      </div>
+      <div style="display:flex;gap:24px;align-items:flex-start;background:#EAF3DE;border-radius:26px;padding:24px 28px;border:1px solid #C0DD97;">
+        <div style="font-size:38px;font-weight:500;color:#639922;flex-shrink:0;line-height:1.2;">04</div>
+        <div style="font-size:26px;color:#444;line-height:1.45;"><span class="hl-g">Patch velocity</span> and supply chain security are now existential priorities</div>
+      </div>
+    </div>
+  </div>
+  <div class="bot-row"><span class="tag tag-o">For developers</span><div class="brand">Claude Mythos</div></div>
+</div>
+
+<!-- S10 CTA -->
+<div class="slide" id="s10">
+  <div class="top-row">
+    <div class="eyebrow">Your turn</div>
+    <div class="slide-num">10 / 10</div>
+  </div>
+  <div class="mid" style="gap:28px;align-items:flex-start;">
+    <div style="font-size:72px;font-weight:500;color:#111;line-height:1.15;">Can AI <span style="color:#F26522;">outpace</span><br>human defenders?</div>
+    <div style="font-size:28px;color:#666;line-height:1.6;">Mythos found <span class="hl-o">thousands of zero-days</span> in weeks. Defenders patch at calendar speed. Attackers will strike at machine speed.</div>
+    <div style="font-size:30px;color:#111;font-weight:500;">Drop your take below. 👇</div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:8px;">
+      <span class="tag tag-o">#ClaudeMythos</span>
+      <span class="tag tag-grey">#ProjectGlasswing</span>
+      <span class="tag tag-grey">#AIcybersecurity</span>
+      <span class="tag tag-grey">#Anthropic</span>
+      <span class="tag tag-grey">#AItools</span>
+    </div>
+  </div>
+  <div class="bot-row">
+    <div style="font-size:22px;color:#888;">Follow for more AI dev breakdowns</div>
+    <div class="brand">Claude Mythos</div>
+  </div>
+</div>
+
+<div style="text-align:center;margin-top:10px;font-size:22px;color:#999;" id="ctr">Slide 1 of 10</div>
+<div style="display:flex;justify-content:center;gap:20px;margin-top:16px;">
+  <button onclick="mv(-1)" style="padding:10px 36px;border-radius:40px;font-size:22px;border:1px solid #E8E8E8;background:white;color:#555;cursor:pointer;">← Prev</button>
+  <button onclick="mv(1)" style="padding:10px 36px;border-radius:40px;font-size:22px;border:1px solid #E8E8E8;background:white;color:#555;cursor:pointer;">Next →</button>
+</div>
+</div>
+
+<script>
+var cur=1,tot=10;
+var nav=document.getElementById('snav');
+for(var i=1;i<=tot;i++){
+  var b=document.createElement('button');
+  b.textContent=i; b.id='n'+i;
+  b.onclick=(function(n){return function(){go(n);};})(i);
+  nav.appendChild(b);
+}
+function go(n){
+  document.getElementById('s'+cur).classList.remove('on');
+  document.getElementById('n'+cur).classList.remove('on');
+  cur=n;
+  document.getElementById('s'+cur).classList.add('on');
+  document.getElementById('n'+cur).classList.add('on');
+  document.getElementById('ctr').textContent='Slide '+cur+' of '+tot;
+}
+function mv(d){var n=cur+d;if(n<1)n=1;if(n>tot)n=tot;go(n);}
+go(1);
+</script>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080" />
+  <title>Sample Carousel</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #fff; font-family: 'Segoe UI', sans-serif; }
+
+    .slide {
+      width: 1080px;
+      height: 1080px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    #s1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+    #s2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+    #s3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+
+    .slide p { font-size: 32px; font-weight: 400; margin-top: 16px; opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div id="s1" class="slide">
+    <span>Slide 1</span>
+    <p>Welcome to the carousel</p>
+  </div>
+
+  <div id="s2" class="slide">
+    <span>Slide 2</span>
+    <p>This is the second slide</p>
+  </div>
+
+  <div id="s3" class="slide">
+    <span>Slide 3</span>
+    <p>And here is the third</p>
+  </div>
+</body>
+</html>
